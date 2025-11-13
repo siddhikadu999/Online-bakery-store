@@ -1,11 +1,8 @@
-# Online-bakery-store
-🍰 Online Bakery Store is a full-stack MERN web app where customers can browse, order, and pay for cakes, pastries, and cookies online. It features a user-friendly interface, secure checkout, and an admin dashboard for managing products, orders, and inventory efficiently.
+# React + Vite
 
-🚀 Features
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-- 🍰 User-friendly online shop for cakes, pastries, and baked goods  
-- 🛒 Shopping cart and checkout flow  
-- 💳 Payment integration (Stripe / Razorpay-ready)  
-- 📦 Order management and real-time updates  
-- 👩‍🍳 Admin dashboard for product and order control  
-- 📱 Fully responsive design  
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
